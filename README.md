@@ -165,7 +165,8 @@ Similarity      Embeddings
           ▼
 Resume Intelligence Dashboard
 ```
-
+- Ensure `.env` or API keys are configured locally before running cloud LLM features.
+- Contributions and issue reports are welcome via pull request.
 ---
 
 ## 🛠️ Technology Stack
